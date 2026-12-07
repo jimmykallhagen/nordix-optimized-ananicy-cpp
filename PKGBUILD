@@ -111,7 +111,8 @@ COMMON_FLAGS="-include unistd.h \
               -falign-functions=1 \
               -falign-loops=1 \
               -fno-math-errno -fno-trapping-math \
-              -fstack-protector -D_FORTIFY_SOURCE=1"
+              -fstack-protector -D_FORTIFY_SOURCE=1 \
+              -DNDEBUG"
 
 # Linker
 export LDFLAGS="-flto=full -fuse-ld=lld \
