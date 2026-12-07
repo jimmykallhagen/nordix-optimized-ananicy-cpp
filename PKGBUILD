@@ -15,9 +15,9 @@
 
 _pkgname=nordix-optimized-ananicy-cpp
 pkgname=nordix-optimized-ananicy-cpp
-pkgver=1.2.0.r1.ga42a187
+pkgver=1.2.0.r3.g3554447
 pkgrel=1
-pkgdesc="Heavily L1 cache optimized: 22-34% more efficient than standard system/git version - fix-missing-unistd-includes.patch
+pkgdesc="Heavily L1 cache optimized: 22-34% more efficient than standard system/git version"
 arch=(x86_64)
 url="https://gitlab.com/ananicy-cpp/ananicy-cpp"
 
@@ -59,7 +59,7 @@ provides=('nordix-optimized-ananicy-cpp')
 conflicts=('ananicy-cpp' 'ananicy-cpp-git')
 
 
-# fix-missing-unistd-includes.patch and  CMakeLists.txt performance patch
+# fix-missing-unistd-includes.patch and CMakeLists.txt 
 prepare() {
   cd "${srcdir}/${_pkgname}"
   
@@ -102,7 +102,8 @@ export CXXFLAGS="$COMMON_FLAGS"
 # Fix missing POSIX/GNU headers + optimize for minimal cache footprint
 COMMON_FLAGS="-include unistd.h \
               -D_GNU_SOURCE \
-              -march=native -mtune=native \
+              -march=native \
+              -mtune=native \
               -Os -pipe -fno-plt \
               -fmerge-all-constants \
               -fomit-frame-pointer \
