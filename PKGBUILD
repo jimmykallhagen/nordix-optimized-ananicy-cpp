@@ -17,7 +17,7 @@ _pkgname=nordix-optimized-ananicy-cpp
 pkgname=nordix-optimized-ananicy-cpp
 pkgver=1.2.0.r3.g3554447
 pkgrel=1
-pkgdesc="Heavily L1 cache optimized: 22-34% more efficient than standard system/git version"
+pkgdesc="Heavily CPU cache optimized: 22-34% more efficient than standard system/git version"
 arch=(x86_64)
 url="https://gitlab.com/ananicy-cpp/ananicy-cpp"
 
